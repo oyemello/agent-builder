@@ -1,0 +1,20 @@
+import { StartNode } from './StartNode';
+import { InputNode } from './InputNode';
+import { OutputNode } from './OutputNode';
+import { AIAgentNode } from './AIAgentNode';
+import { FilePromptNode } from './FilePromptNode';
+import { MCPConnectorNode } from './MCPConnectorNode';
+import { HTTPSNode } from './HTTPSNode';
+import { WebhookNode } from './WebhookNode';
+import { MemoryNode } from './MemoryNode';
+
+export const nodeTypes = {
+    input: InputNode,
+    output: OutputNode,
+    aiAgent: AIAgentNode,
+    filePrompt: FilePromptNode,
+    mcpConnector: MCPConnectorNode,
+    httpsNode: HTTPSNode,
+    webhookNode: WebhookNode,
+    memoryNode: MemoryNode,
+};
