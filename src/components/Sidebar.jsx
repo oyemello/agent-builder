@@ -77,6 +77,9 @@ export default function Sidebar() {
                 <SidebarItem type="filePrompt" label="File Prompt" icon="chat_paste_go" color="text-orange-500 border-orange-200 hover:border-orange-400" isCollapsed={isCollapsed} />
                 <SidebarItem type="mcpConnector" label="MCP Tool" icon={McpIcon} color="text-cyan-500 border-cyan-200 hover:border-cyan-400" isCollapsed={isCollapsed} />
                 <SidebarItem type="httpsNode" label="HTTPS" icon="http" color="text-indigo-500 border-indigo-200 hover:border-indigo-400" isCollapsed={isCollapsed} />
+                <SidebarItem type="httpTrigger" label="HTTP Trigger" icon="language" color="text-teal-500 border-teal-200 hover:border-teal-400" isCollapsed={isCollapsed} />
+                <SidebarItem type="httpRequest" label="HTTP Request" icon="send" color="text-sky-500 border-sky-200 hover:border-sky-400" isCollapsed={isCollapsed} />
+                <SidebarItem type="agentNode" label="Agent" icon="smart_toy" color="text-violet-500 border-violet-200 hover:border-violet-400" isCollapsed={isCollapsed} />
                 <SidebarItem type="webhookNode" label="Webhook" icon={WebhookIcon} color="text-orange-500 border-orange-200 hover:border-orange-400" isCollapsed={isCollapsed} />
                 <SidebarItem type="memoryNode" label="Memory" icon="memory" color="text-pink-500 border-pink-200 hover:border-pink-400" isCollapsed={isCollapsed} />
             </div>
